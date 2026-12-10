@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets & local config
+.env
+.env.local
+!.env.example
+
+# Runtime data (never commit personal databases or uploads)
+backend/data/
+backend/uploads/
+*.db
+*.db-wal
+*.db-shm
+
+# Build & test output
+frontend/dist/
+frontend/tests/e2e/screenshots/
+coverage/
+*.log
+.DS_Store
+Thumbs.db

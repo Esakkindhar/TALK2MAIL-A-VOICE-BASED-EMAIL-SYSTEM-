@@ -1,0 +1,2 @@
+// Ordered list of schema migrations. Append new files; never edit applied ones.
+module.exports = [require('./001_initial_schema')];
